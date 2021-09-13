@@ -4,7 +4,7 @@ We are competing in the Moonshot Jr. Hackathon 2021. Our idea is a browser exten
 
 Our teammates:
 - Joshua(ML and DL enthusiast)
-- Raghavi(Django expert)
+- Raghavi(HTML expert)
 - Rishi(Javascript pro)
 
 We are building in full spite. Hang on as we cross the finish line! Our product will be soon available to awaiting customers.
